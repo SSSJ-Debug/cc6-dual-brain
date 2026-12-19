@@ -1,0 +1,20 @@
+# 构建产物 / 系统垃圾
+*.class
+*.dex
+*.apk
+*.img
+*.zip
+*.tar
+build/
+out/
+dist/
+*.keystore
+
+# 绝不提交：固件、分区备份、日志、抓包、个人密钥
+firmware/
+backup/
+logs/
+captures/
+*.pcap
+adbkey*
+cc6_adb_keys*
